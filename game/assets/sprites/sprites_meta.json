@@ -1,0 +1,158 @@
+{
+  "explosion": {
+    "sheet": "res://assets/sprites/explosion.png",
+    "frames": 18,
+    "cell_w": 217,
+    "cell_h": 163,
+    "dx": -25.07,
+    "dy": -25.07
+  },
+  "rocket_smoke": {
+    "sheet": "res://assets/sprites/rocket_smoke.png",
+    "frames": 6,
+    "cell_w": 128,
+    "cell_h": 128,
+    "dx": -64.0,
+    "dy": -64.0
+  },
+  "fireball": {
+    "sheet": "res://assets/sprites/fireball.png",
+    "frames": 16,
+    "cell_w": 13,
+    "cell_h": 16,
+    "dx": -6.3,
+    "dy": -9.6
+  },
+  "blood_splat": {
+    "sheet": "res://assets/sprites/blood_splat.png",
+    "frames": 4,
+    "cell_w": 59,
+    "cell_h": 56,
+    "dx": -29.5,
+    "dy": -26.0
+  },
+  "bullet_hit": {
+    "sheet": "res://assets/sprites/bullet_hit.png",
+    "frames": 13,
+    "cell_w": 17,
+    "cell_h": 28,
+    "dx": -8.32,
+    "dy": -23.82
+  },
+  "scorch_mark": {
+    "sheet": "res://assets/sprites/scorch_mark.png",
+    "frames": 1,
+    "cell_w": 122,
+    "cell_h": 122,
+    "dx": -60.69,
+    "dy": -60.69
+  },
+  "smoke_cloud": {
+    "sheet": "res://assets/sprites/smoke_cloud.png",
+    "frames": 15,
+    "cell_w": 128,
+    "cell_h": 128,
+    "dx": -64.0,
+    "dy": -100.25
+  },
+  "barrel": {
+    "sheet": "res://assets/sprites/barrel.png",
+    "frames": 1,
+    "cell_w": 36,
+    "cell_h": 46,
+    "dx": -19.0,
+    "dy": -32.05
+  },
+  "chargepack": {
+    "sheet": "res://assets/sprites/chargepack.png",
+    "frames": 2,
+    "cell_w": 28,
+    "cell_h": 26,
+    "dx": -9.4,
+    "dy": -8.4
+  },
+  "mine": {
+    "sheet": "res://assets/sprites/mine.png",
+    "frames": 2,
+    "cell_w": 25,
+    "cell_h": 21,
+    "dx": -10.25,
+    "dy": -7.8
+  },
+  "pickup": {
+    "sheet": "res://assets/sprites/pickup.png",
+    "frames": 1,
+    "cell_w": 32,
+    "cell_h": 30,
+    "dx": -15.0,
+    "dy": -18.9
+  },
+  "fake_wall": {
+    "sheet": "res://assets/sprites/fake_wall.png",
+    "frames": 10,
+    "cell_w": 45,
+    "cell_h": 49,
+    "dx": -25.85,
+    "dy": -32.75
+  },
+  "cluster_shell": {
+    "sheet": "res://assets/sprites/cluster_shell.png",
+    "frames": 1,
+    "cell_w": 8,
+    "cell_h": 5,
+    "dx": -3.6,
+    "dy": -2.95
+  },
+  "grenade": {
+    "sheet": "res://assets/sprites/grenade.png",
+    "frames": 1,
+    "cell_w": 7,
+    "cell_h": 7,
+    "dx": -3.2,
+    "dy": -5.4
+  },
+  "rocket": {
+    "sheet": "res://assets/sprites/rocket.png",
+    "frames": 3,
+    "cell_w": 20,
+    "cell_h": 21,
+    "dx": -10.05,
+    "dy": -7.2
+  },
+  "muzzle_pistol": {
+    "sheet": "res://assets/sprites/muzzle_pistol.png",
+    "frames": 8,
+    "cell_w": 88,
+    "cell_h": 60,
+    "dx": -44.0,
+    "dy": -30.0,
+    "omni_dirs": 8
+  },
+  "muzzle_railgun": {
+    "sheet": "res://assets/sprites/muzzle_railgun.png",
+    "frames": 8,
+    "cell_w": 88,
+    "cell_h": 60,
+    "dx": -44.0,
+    "dy": -30.0,
+    "omni_dirs": 8
+  },
+  "muzzle_shotgun": {
+    "sheet": "res://assets/sprites/muzzle_shotgun.png",
+    "frames": 8,
+    "cell_w": 88,
+    "cell_h": 60,
+    "dx": -44.0,
+    "dy": -30.0,
+    "omni_dirs": 8
+  },
+  "muzzle_uzi": {
+    "sheet": "res://assets/sprites/muzzle_uzi.png",
+    "frames": 8,
+    "cell_w": 88,
+    "cell_h": 60,
+    "dx": -44.0,
+    "dy": -30.0,
+    "omni_dirs": 8
+  }
+}
