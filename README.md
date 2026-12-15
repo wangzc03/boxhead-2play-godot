@@ -8,11 +8,7 @@
 
 ---
 
-## 中文说明
 
-### 项目简介
-- 基于 **Godot 4.7.2** 引擎对经典 Flash 游戏 **《僵尸危机3》（Boxhead: 2Play Rooms）** 进行 **1:1 原汁原味复刻**。
-- 完整还原了原版的启动加载界面、开场动画与音效、全部 18 张经典地图、4 名可操作角色（BON / BIND / BERT / BAMBO）、10 种武器与 59+ 连杀倍率升级体系、2.5D 阴影与枪口火焰、单人 / 双人合作 / 双人分屏死斗三大模式、暂停升级表与本地离线排行榜。
 
 ### 截图预览
 | 选关界面 | 实机战斗 |
@@ -31,10 +27,6 @@
 ---
 
 ## English
-
-### About
-- A faithful **1:1 desktop remake** of Sean Cooper's classic Flash game ***Boxhead: 2Play Rooms***, rebuilt in **Godot 4.7.2** via Vibe Coding with **Gemini 4** (Antigravity).
-- Recreates the original preloader & opening intro animations, all **18 classic rooms**, **4 playable characters** (BON, BIND, BERT, BAMBO), **10 unlockable weapons** & **59+ kill-multiplier upgrades**, authentic 2.5D actor shadows & muzzle flashes, **Single Play / Cooperative / 2-Player Split-Screen Death Match**, pause upgrade table, and a local offline Top-10 leaderboard per room.
 
 ### How to Play
 1. **Windows Standalone (Recommended)**: Download the latest Windows `.zip` from **[Releases](https://github.com/wangzc03/boxhead-2play-godot/releases)**, extract, and launch the `.exe`.
