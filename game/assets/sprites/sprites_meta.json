@@ -4,8 +4,8 @@
     "frames": 18,
     "cell_w": 217,
     "cell_h": 163,
-    "dx": -25.07,
-    "dy": -25.07
+    "dx": -108.5,
+    "dy": -102.5
   },
   "rocket_smoke": {
     "sheet": "res://assets/sprites/rocket_smoke.png",
